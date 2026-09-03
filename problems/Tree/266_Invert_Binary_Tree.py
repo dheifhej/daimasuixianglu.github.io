@@ -17,8 +17,8 @@ class Solution:
         if root is None:
             return root
         def traversal(node):
-            if node is None:
-                return
+            # if node is None:
+            #     return
             node.left, node.right = node.right, node.left
             if node.left:
                 traversal(node.left)

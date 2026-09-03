@@ -7,7 +7,7 @@
 移除多余空格 : "the sky is blue"
 字符串反转："eulb si yks eht"
 单词反转："blue is sky the"
-时间复杂度: 
+时间复杂度: O(n^2)
 空间复杂度: 限制在O(1)的额外空间复杂度下
 """
 class Solution:

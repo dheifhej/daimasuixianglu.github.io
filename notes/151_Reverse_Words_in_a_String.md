@@ -26,3 +26,15 @@ class Solution:
         return " ".join(words)
 ```
 
+```
+class Solution:
+    def reverseWords(self, s: str) -> str:
+        words = s.split()
+        words = words[::-1]
+        return " ".join(words)
+```
+
+
+外层 while：负责找单词。 
+内层 while：负责把整个单词复制出来。 
+这是一种算法里非常经典的 扫描（Scan）→ 找到目标 → 提取/处理（Extract/Process）→ 继续扫描
